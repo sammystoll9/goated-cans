@@ -35,14 +35,16 @@
     {
      "f": "Watermelon",
      "i": "ghost-watermelon",
-     "u": "https://www.ghostlifestyle.com"
+     "u": "https://www.ghostlifestyle.com",
+     "a": "2026-12-16"
     },
     {
      "f": "Blueberry Cream",
      "i": "ghost-blueberry-cream",
      "u": "https://www.ghostlifestyle.com",
      "st": "soon",
-     "l": "2027-01-04"
+     "l": "2027-01-04",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -76,7 +78,8 @@
      "f": "Orange Freezie",
      "i": "batch27-orange-freezie",
      "u": "https://www.bulldognutrition.com/products/tc-nutrition-batch-27-energy-drink-12-cans",
-     "l": "2026-10-31"
+     "l": "2026-10-31",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -114,12 +117,14 @@
     {
      "f": "Cherry Snow Cone",
      "i": "bum-cherry-snowcone",
-     "u": "https://www.vitaminshoppe.com/b/bum-energy"
+     "u": "https://www.vitaminshoppe.com/b/bum-energy",
+     "a": "2026-12-16"
     },
     {
      "f": "Sour Snow Cone",
      "i": "bum-sour-snowcone",
-     "u": "https://www.vitaminshoppe.com/b/bum-energy"
+     "u": "https://www.vitaminshoppe.com/b/bum-energy",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -218,7 +223,8 @@
      "f": "Sugar Cookie",
      "i": "alani-sugar-cookie",
      "u": "https://www.alaninu.com",
-     "l": "2026-11-20"
+     "l": "2026-11-20",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -278,14 +284,16 @@
      "u": "https://www.monsterenergy.com/en-us/energy-drinks/",
      "mg": 150,
      "st": "soon",
-     "l": "2027-01-05"
+     "l": "2027-01-05",
+     "a": "2026-12-16"
     },
     {
      "f": "Juice Razz Rocket",
      "i": "monster-juice-razz-rocket",
      "u": "https://www.monsterenergy.com/en-us/energy-drinks/",
      "st": "soon",
-     "l": "2027-01-05"
+     "l": "2027-01-05",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -324,7 +332,8 @@
      "f": "Shirley Temple",
      "i": "ryse-shirley-temple",
      "u": "https://www.stack3d.com/2026/10/shirley-temple-ryse-fuel-energy-drink/",
-     "st": "soon"
+     "st": "soon",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -439,7 +448,8 @@
      "f": "Shirley Temple",
      "i": "grizzly-shirley-temple",
      "u": "https://drinkgrizzly.com",
-     "l": "2026-11-19"
+     "l": "2026-11-19",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -479,7 +489,8 @@
      "i": "c4-cocoa-loco",
      "u": "https://www.stack3d.com/2026/10/cocoa-loco-c4-energy-drink/",
      "st": "soon",
-     "l": "2027-01-15"
+     "l": "2027-01-15",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -493,7 +504,8 @@
      "f": "Blood Orange Sorbet",
      "i": "bang-blood-orange-sorbet",
      "u": "https://www.stack3d.com/2026/11/blood-orange-sorbet-bang-energy-drink/",
-     "l": "2026-11-13"
+     "l": "2026-11-13",
+     "a": "2026-12-16"
     }
    ]
   },
@@ -507,7 +519,8 @@
      "f": "Dick",
      "i": "echelon-dick",
      "u": "https://drinkechelon.com/products/dick",
-     "l": "2026-12-15"
+     "l": "2026-12-15",
+     "a": "2026-12-16"
     }
    ]
   }

@@ -34,6 +34,7 @@ Brands and PNG name prefixes: Ghost `ghost`, Batch 27 `batch27`, Bum `bum`, Alan
 Each drink in `flavors.json` can carry facts, and the widget works out the badge from today's date, so badges switch on and off by themselves:
 - `"l"`: launch date, `YYYY-MM-DD` (the real one, or the expected one for a drink that is not out yet).
 - `"r"`: most recent restock date.
+- `"a"`: the date the drink was added (today's date when you add it). The widget makes it the drink of the day the very next day. Several added the same day go out one a day (launched first, then confirmed upcoming, then the rest). A drink added later jumps ahead of the queue. Always set `"a"` on every new drink, with the real date you add it.
 - `"st"`: only for a drink that is NOT out yet. `"soon"` = confirmed by the company (press release, its own site or store, official can art). `"rumor"` = not confirmed by the company. Remove `"st"` once it launches (or leave it: it stops counting when `l` has passed).
 Badge rules: NEW = launched in the last 60 days. IT'S BACK! = restocked in the last 30 days (`r`). COMING SOON = `st` is `soon`. RUMORED = `st` is `rumor`. NEW beats IT'S BACK!. A drink with no `l`, `r` or `st` gets no badge. Only add a date that a source backs up; if there is no source, leave it out.
 When a photo is sent by the owner: cut it out as above, add the drink, set `l` / `st` from what the sources say, and log it in `NEW_FLAVORS.md`.
