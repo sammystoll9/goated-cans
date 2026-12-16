@@ -1,0 +1,419 @@
+{
+ "updated": "2026-12-16",
+ "brands": [
+  {
+   "tile": "Ghost",
+   "name": "GHOST",
+   "mg": 200,
+   "oz": "16 oz",
+   "drinks": [
+    {
+     "f": "Sour Watermelon",
+     "i": "ghost-sour-watermelon",
+     "u": "https://www.heb.com/product-detail/-/4996034"
+    },
+    {
+     "f": "Tropical Mango",
+     "i": "ghost-tropical-mango",
+     "u": "https://www.heb.com/product-detail/-/4996037"
+    },
+    {
+     "f": "Orange Cream",
+     "i": "ghost-orange-cream",
+     "u": "https://www.heb.com/product-detail/-/6288020"
+    },
+    {
+     "f": "Blue Raspberry",
+     "i": "ghost-blue-raspberry",
+     "u": "https://www.heb.com/product-detail/-/4996036"
+    },
+    {
+     "f": "Redberry",
+     "i": "ghost-redberry",
+     "u": "https://www.heb.com/product-detail/-/4996038"
+    }
+   ]
+  },
+  {
+   "tile": "Batch 27",
+   "name": "BATCH 27",
+   "mg": 180,
+   "oz": "16 oz",
+   "drinks": [
+    {
+     "f": "Rocket Pop",
+     "i": "batch27-rocket-pop",
+     "u": "https://www.bulldognutrition.com/products/tc-nutrition-batch-27-energy-drink-12-cans"
+    },
+    {
+     "f": "Rainbow Sherbet",
+     "i": "batch27-rainbow-sherbet",
+     "u": "https://www.bulldognutrition.com/products/tc-nutrition-batch-27-energy-drink-12-cans"
+    },
+    {
+     "f": "Winter Frost",
+     "i": "batch27-winter-frost",
+     "u": "https://www.bulldognutrition.com/products/tc-nutrition-batch-27-energy-drink-12-cans"
+    },
+    {
+     "f": "Miami Vice",
+     "i": "batch27-miami-vice",
+     "u": "https://www.bulldognutrition.com/products/tc-nutrition-batch-27-energy-drink-12-cans"
+    }
+   ]
+  },
+  {
+   "tile": "Bum",
+   "name": "BUM ENERGY",
+   "mg": 112,
+   "oz": "12 oz",
+   "drinks": [
+    {
+     "f": "Blue Snow Cone",
+     "i": "bum-blue-snow-cone",
+     "u": "https://www.heb.com/product-detail/-/11927012"
+    },
+    {
+     "f": "Cherry Frost",
+     "i": "bum-cherry-frost",
+     "u": "https://www.heb.com/product-detail/-/11009008"
+    },
+    {
+     "f": "Peach Mango",
+     "i": "bum-peach-mango",
+     "u": "https://www.heb.com/product-detail/-/11008012"
+    },
+    {
+     "f": "Dr Bum",
+     "i": "bum-dr-bum",
+     "u": "https://www.heb.com/product-detail/-/15562534"
+    },
+    {
+     "f": "Pink Lemonade",
+     "i": "bum-pink-lemonade",
+     "u": "https://www.heb.com/product-detail/-/15558043"
+    }
+   ]
+  },
+  {
+   "tile": "Alani",
+   "name": "ALANI NU",
+   "mg": 200,
+   "oz": "12 oz",
+   "drinks": [
+    {
+     "f": "Blue Slush",
+     "i": "alani-blue-slush",
+     "u": "https://www.alaninu.com/products/energy-drink-blue-slush"
+    },
+    {
+     "f": "Breezeberry",
+     "i": "alani-breezeberry",
+     "u": "https://www.alaninu.com/products/energy-drink-breezeberry"
+    },
+    {
+     "f": "Cherry Slush",
+     "i": "alani-cherry-slush",
+     "u": "https://www.alaninu.com/products/energy-drink-cherry-slush"
+    },
+    {
+     "f": "Cherry Twist",
+     "i": "alani-cherry-twist",
+     "u": "https://www.alaninu.com/products/energy-drink-cherry-twist"
+    },
+    {
+     "f": "Cosmic Stardust",
+     "i": "alani-cosmic-stardust",
+     "u": "https://www.alaninu.com/products/energy-drink-cosmic-stardust"
+    },
+    {
+     "f": "Cotton Candy",
+     "i": "alani-cotton-candy",
+     "u": "https://www.alaninu.com/products/energy-drink-cotton-candy"
+    },
+    {
+     "f": "Dream Float",
+     "i": "alani-dream-float",
+     "u": "https://www.alaninu.com/products/energy-drink-dream-float"
+    },
+    {
+     "f": "Hawaiian Shaved Ice",
+     "i": "alani-hawaiian-shaved-ice",
+     "u": "https://www.alaninu.com/products/energy-drink-hawaiian-shaved-ice"
+    },
+    {
+     "f": "Juicy Peach",
+     "i": "alani-juicy-peach",
+     "u": "https://www.alaninu.com/products/energy-drink-juicy-peach"
+    },
+    {
+     "f": "Lime Slush",
+     "i": "alani-lime-slush",
+     "u": "https://www.alaninu.com/products/energy-drink-lime-slush"
+    },
+    {
+     "f": "Orange Kiss",
+     "i": "alani-orange-kiss",
+     "u": "https://www.alaninu.com/products/energy-drink-orange-kiss"
+    },
+    {
+     "f": "Pink Slush",
+     "i": "alani-pink-slush",
+     "u": "https://www.alaninu.com/products/energy-drink-pink-slush"
+    },
+    {
+     "f": "Purple Cotton Candy",
+     "i": "alani-purple-cotton-candy",
+     "u": "https://www.alaninu.com/products/energy-drink-purple-cotton-candy"
+    },
+    {
+     "f": "Sherbet Swirl",
+     "i": "alani-sherbet-swirl",
+     "u": "https://www.alaninu.com/products/energy-drink-sherbet-swirl"
+    },
+    {
+     "f": "Strawberry Sunrise",
+     "i": "alani-strawberry-sunrise",
+     "u": "https://www.alaninu.com/products/energy-drink-strawberry-sunrise"
+    },
+    {
+     "f": "Watermelon Wave",
+     "i": "alani-watermelon-wave",
+     "u": "https://www.alaninu.com/products/energy-drink-watermelon-wave"
+    },
+    {
+     "f": "Winter Wonderland",
+     "i": "alani-winter-wonderland",
+     "u": "https://www.alaninu.com/products/energy-drink-winter-wonderland"
+    }
+   ]
+  },
+  {
+   "tile": "Gorilla",
+   "name": "GORILLA MIND",
+   "mg": 200,
+   "oz": "16 oz",
+   "drinks": [
+    {
+     "f": "Black Cherry Vanilla",
+     "i": "gorilla-black-cherry-vanilla",
+     "u": "https://www.heb.com/product-detail/-/15866029"
+    },
+    {
+     "f": "Arctic White",
+     "i": "gorilla-arctic-white",
+     "u": "https://www.heb.com/product-detail/-/15867568"
+    },
+    {
+     "f": "White Gummy Bear",
+     "i": "gorilla-white-gummy-bear",
+     "u": "https://www.heb.com/product-detail/-/15866027"
+    },
+    {
+     "f": "Wild Grape",
+     "i": "gorilla-wild-grape",
+     "u": "https://www.heb.com/product-detail/-/15866533"
+    },
+    {
+     "f": "Blackberry Lemonade",
+     "i": "gorilla-blackberry-lemonade",
+     "u": "https://www.heb.com/product-detail/-/15867207"
+    }
+   ]
+  },
+  {
+   "tile": "Monster",
+   "name": "MONSTER",
+   "mg": 160,
+   "oz": "16 oz",
+   "drinks": [
+    {
+     "f": "Pacific Punch",
+     "i": "monster-pacific-punch",
+     "u": "https://www.heb.com/product-detail/-/2409503"
+    },
+    {
+     "f": "Ultra Ruby Red",
+     "i": "monster-ultra-ruby-red",
+     "u": "https://www.heb.com/product-detail/-/10983523",
+     "mg": 150
+    }
+   ]
+  },
+  {
+   "tile": "Ryse",
+   "name": "RYSE FUEL",
+   "mg": 200,
+   "oz": "16 oz",
+   "drinks": [
+    {
+     "f": "Pink Splash",
+     "i": "ryse-pink-splash",
+     "u": "https://www.heb.com/product-detail/-/10599512"
+    },
+    {
+     "f": "Ring Pop Berry Blast",
+     "i": "ryse-ring-pop-berry-blast",
+     "u": "https://www.heb.com/product-detail/-/6385005"
+    },
+    {
+     "f": "Cotton Candy",
+     "i": "ryse-cotton-candy",
+     "u": "https://www.heb.com/product-detail/-/11626515"
+    },
+    {
+     "f": "Rainbow Sherbet",
+     "i": "ryse-rainbow-sherbet",
+     "u": "https://www.heb.com/product-detail/-/10600008"
+    },
+    {
+     "f": "SunnyD",
+     "i": "ryse-sunnyd",
+     "u": "https://www.heb.com/product-detail/-/6386530"
+    }
+   ]
+  },
+  {
+   "tile": "ABE",
+   "name": "ABE",
+   "mg": 200,
+   "oz": "330 ml",
+   "drinks": [
+    {
+     "f": "Blue Lagoon",
+     "i": "abe-blue-lagoon",
+     "u": "https://www.bulldognutrition.com/products/abe-energy-performance-drink-1-case"
+    },
+    {
+     "f": "Tang Orange",
+     "i": "abe-tang-orange",
+     "u": "https://www.bulldognutrition.com/products/abe-energy-performance-drink-1-case"
+    },
+    {
+     "f": "Tang Orange Strawberry",
+     "i": "abe-tang-orange-strawberry",
+     "u": "https://www.bulldognutrition.com/products/abe-energy-performance-drink-1-case"
+    }
+   ]
+  },
+  {
+   "tile": "Phorm",
+   "name": "PHORM",
+   "mg": 200,
+   "oz": "16 oz",
+   "drinks": [
+    {
+     "f": "Orange Fury",
+     "i": "phorm-orange-fury",
+     "u": "https://www.heb.com/product-detail/-/15558524"
+    },
+    {
+     "f": "Blue Blitz",
+     "i": "phorm-blue-blitz",
+     "u": "https://www.heb.com/product-detail/-/15558523"
+    },
+    {
+     "f": "Screamin' Freedom",
+     "i": "phorm-screamin-freedom",
+     "u": "https://www.heb.com/product-detail/-/13766512"
+    },
+    {
+     "f": "Silver Lightning",
+     "i": "phorm-silver-lightning",
+     "u": "https://www.heb.com/product-detail/-/15991512"
+    }
+   ]
+  },
+  {
+   "tile": "Grizzly",
+   "name": "GRIZZLY",
+   "mg": 160,
+   "oz": "16 oz",
+   "drinks": [
+    {
+     "f": "Blue Creamsicle",
+     "i": "grizzly-blue-creamsicle",
+     "u": "https://drinkgrizzly.com/products/blue-creamsicle"
+    },
+    {
+     "f": "Cherry Cola",
+     "i": "grizzly-cherry-cola",
+     "u": "https://drinkgrizzly.com/products/cherry-cola"
+    },
+    {
+     "f": "Cream Soda",
+     "i": "grizzly-cream-soda",
+     "u": "https://drinkgrizzly.com/products/cream-soda"
+    },
+    {
+     "f": "Mountain Buzz",
+     "i": "grizzly-mountain-buzz",
+     "u": "https://drinkgrizzly.com/products/mountain-buzz"
+    },
+    {
+     "f": "Mountainberry Lemonade",
+     "i": "grizzly-mountainberry-lemonade",
+     "u": "https://drinkgrizzly.com/products/mountainberry-lemondae"
+    },
+    {
+     "f": "Orange Mango",
+     "i": "grizzly-orange-mango",
+     "u": "https://drinkgrizzly.com/products/orange-mango"
+    },
+    {
+     "f": "Rocket Pop",
+     "i": "grizzly-rocket-pop",
+     "u": "https://drinkgrizzly.com/products/rocket-pop"
+    },
+    {
+     "f": "Root Beer",
+     "i": "grizzly-root-beer",
+     "u": "https://drinkgrizzly.com/products/root-beer"
+    },
+    {
+     "f": "Sour Gummy Bear",
+     "i": "grizzly-sour-gummy-bear",
+     "u": "https://drinkgrizzly.com/products/orange-mango-copy"
+    },
+    {
+     "f": "Strawberry Kiwi",
+     "i": "grizzly-strawberry-kiwi",
+     "u": "https://drinkgrizzly.com/products/strawberry-kiwi"
+    }
+   ]
+  },
+  {
+   "tile": "C4",
+   "name": "C4",
+   "mg": 200,
+   "oz": "16 oz",
+   "drinks": [
+    {
+     "f": "Frozen Bombsicle",
+     "i": "c4-frozen-bombsicle",
+     "u": "https://www.heb.com/product-detail/-/2229356"
+    },
+    {
+     "f": "Midnight Cherry",
+     "i": "c4-midnight-cherry",
+     "u": "https://www.heb.com/product-detail/-/4133012"
+    },
+    {
+     "f": "Orange Slice",
+     "i": "c4-orange-slice",
+     "u": "https://www.heb.com/product-detail/-/4131034"
+    },
+    {
+     "f": "Tropical Blast",
+     "i": "c4-tropical-blast",
+     "u": "https://www.heb.com/product-detail/-/2666556"
+    },
+    {
+     "f": "Grape Popsicle",
+     "i": "c4-grape-popsicle",
+     "u": "https://www.heb.com/product-detail/-/10852008"
+    }
+   ]
+  }
+ ]
+}
